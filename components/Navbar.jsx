@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="w-full border-b border-gray-100 bg-white px-4 lg:px-0">
-      <div className="mx-auto flex h-16 max-w-5xl items-center justify-between">
+    <nav className="w-full border-b border-gray-100 bg-white px-4 lg:px-0 sticky top-0 z-10">
+      <div className="mx-auto flex h-16 max-w-5xl bg-linear-120 to-orange-50 from-zinc-50 border border-zinc-200 lg:px-6 px-4 py-2 rounded-full my-2 items-center justify-between">
 
         {/* Logo */}
         <Link
@@ -43,7 +43,7 @@ export default function Navbar() {
         {/* Sign In */}
         <Link
           href="/login"
-          className="rounded-[1px] px-5 py-2 text-sm hover:scale-105 active:scale-95 font-medium transition hover:bg-zinc-700 hover:text-white border"
+          className="rounded-[1px] px-5 py-2 text-sm hover:scale-105 active:scale-95 font-medium transition bg-linear-210 hover:bg-zinc-700 hover:text-white border"
         >
           Sign In
         </Link>
